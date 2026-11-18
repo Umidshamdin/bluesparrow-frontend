@@ -1,0 +1,461 @@
+.artist-about-page {
+  --about-primary: #173b42;
+  --about-accent: #ddeff3;
+  --about-muted: #738185;
+  --about-light: #edf5f6;
+  --about-border: #dce5e7;
+  position: relative;
+  width: 100%;
+  padding: 80px 0 90px;
+  background: #ffffff;
+  box-sizing: border-box;
+  overflow: hidden;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.artist-about-page *,
+.artist-about-page *::before,
+.artist-about-page *::after {
+  box-sizing: border-box;
+}
+
+.artist-about-container {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: 85px;
+  width: min(100% - 100px, 1320px);
+  min-height: 580px;
+  margin: 0 auto;
+  padding: 35px 45px 35px 25px;
+  background: #ffffff;
+}
+
+.artist-about-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 0;
+  padding: 30px 0;
+  background: transparent;
+}
+
+.artist-about-text {
+  position: relative;
+  width: 100%;
+  max-width: 570px;
+}
+
+.artist-about-text::before {
+  content: 'BLUE SPARROW';
+  display: flex;
+  align-items: center;
+  width: max-content;
+  margin-bottom: 24px;
+  padding: 9px 18px;
+  border: 1px solid var(--about-border);
+  border-radius: 4px;
+  background: var(--about-accent);
+  color: var(--about-primary);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 3px;
+}
+
+.artist-about-text h1 {
+  position: relative;
+  margin: 0 0 30px;
+  padding: 0 0 24px;
+  color: var(--about-primary);
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(30px, 3vw, 48px);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: -1.6px;
+}
+
+.artist-about-text h1::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 55px;
+  height: 3px;
+  background: var(--about-accent);
+}
+
+.artist-about-description {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.artist-about-description p {
+  margin: 0;
+  padding: 0;
+  color: var(--about-muted);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 2;
+  letter-spacing: 0.15px;
+}
+
+.artist-about-description p:first-child {
+  color: var(--about-primary);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+.artist-about-text::after {
+  content: 'Afsana Shamdinli';
+  display: block;
+  margin-top: 34px;
+  padding-top: 25px;
+  border-top: 1px solid var(--about-border);
+  color: var(--about-primary);
+  font-family: 'The Nautigal', 'Brush Script MT', cursive;
+  font-size: 49px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.3px;
+}
+
+.artist-about-image {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+  height: 580px;
+  margin: 0;
+  padding: 0;
+  background: var(--about-light);
+  overflow: visible;
+}
+
+.artist-about-image::before {
+  content: '';
+  position: absolute;
+  top: -26px;
+  right: -26px;
+  bottom: 26px;
+  left: 26px;
+  z-index: -2;
+  background: var(--about-accent);
+}
+
+.artist-about-image::after {
+  content: '';
+  position: absolute;
+  top: 18px;
+  right: -18px;
+  bottom: -18px;
+  left: 18px;
+  z-index: -1;
+  border: 1px solid #b5d4dc;
+  pointer-events: none;
+}
+
+.artist-about-image img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--about-border);
+  border-radius: 2px;
+  object-fit: cover;
+  object-position: center;
+  box-shadow: 0 15px 45px rgba(23, 59, 66, 0.09);
+  transition: transform 400ms ease, box-shadow 400ms ease;
+}
+
+.artist-about-image:hover img {
+  transform: translate(-3px, -3px);
+  box-shadow: 0 20px 50px rgba(23, 59, 66, 0.14);
+}
+
+@media (max-width: 1440px) {
+  .artist-about-page {
+    padding: 65px 0 75px;
+  }
+
+  .artist-about-container {
+    width: min(100% - 80px, 1320px);
+    min-height: 540px;
+    gap: 65px;
+    padding: 30px 35px 30px 15px;
+  }
+
+  .artist-about-image {
+    height: 540px;
+  }
+
+  .artist-about-text h1 {
+    font-size: 43px;
+  }
+
+  .artist-about-description p {
+    font-size: 14px;
+  }
+
+  .artist-about-description p:first-child {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .artist-about-page {
+    padding: 55px 0 65px;
+  }
+
+  .artist-about-container {
+    width: calc(100% - 64px);
+    min-height: 490px;
+    gap: 45px;
+    padding: 25px 30px 25px 10px;
+  }
+
+  .artist-about-image {
+    height: 500px;
+  }
+
+  .artist-about-text h1 {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    font-size: 37px;
+  }
+
+  .artist-about-text::before {
+    margin-bottom: 20px;
+  }
+
+  .artist-about-description {
+    gap: 14px;
+  }
+
+  .artist-about-description p {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .artist-about-description p:first-child {
+    font-size: 15px;
+  }
+
+  .artist-about-text::after {
+    margin-top: 25px;
+    padding-top: 20px;
+    font-size: 43px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .artist-about-page {
+    padding: 45px 0 55px;
+  }
+
+  .artist-about-container {
+    width: calc(100% - 48px);
+    min-height: 440px;
+    gap: 35px;
+    padding: 25px 22px 25px 5px;
+  }
+
+  .artist-about-content {
+    padding: 15px 0;
+  }
+
+  .artist-about-text h1 {
+    font-size: 31px;
+    letter-spacing: -1px;
+  }
+
+  .artist-about-text::before {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+  }
+
+  .artist-about-description {
+    gap: 12px;
+  }
+
+  .artist-about-description p {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .artist-about-description p:first-child {
+    font-size: 14px;
+  }
+
+  .artist-about-image {
+    height: 470px;
+  }
+
+  .artist-about-image::before {
+    top: -18px;
+    right: -18px;
+    bottom: 18px;
+    left: 18px;
+  }
+
+  .artist-about-image::after {
+    top: 12px;
+    right: -12px;
+    bottom: -12px;
+    left: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .artist-about-page {
+    padding: 35px 0 50px;
+  }
+
+  .artist-about-container {
+    grid-template-columns: 1fr;
+    width: calc(100% - 48px);
+    min-height: auto;
+    gap: 40px;
+    padding: 10px 10px 20px 0;
+  }
+
+  .artist-about-content {
+    padding: 10px 5px;
+  }
+
+  .artist-about-text {
+    max-width: none;
+  }
+
+  .artist-about-text::before {
+    margin-bottom: 18px;
+  }
+
+  .artist-about-text h1 {
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    font-size: 35px;
+  }
+
+  .artist-about-description {
+    gap: 14px;
+  }
+
+  .artist-about-description p {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .artist-about-description p:first-child {
+    font-size: 16px;
+  }
+
+  .artist-about-text::after {
+    margin-top: 27px;
+    padding-top: 20px;
+    font-size: 45px;
+  }
+
+  .artist-about-image {
+    height: auto;
+    aspect-ratio: 5 / 4;
+  }
+
+  .artist-about-image img {
+    position: absolute;
+    inset: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .artist-about-page {
+    padding: 25px 0 35px;
+  }
+
+  .artist-about-container {
+    width: calc(100% - 36px);
+    gap: 32px;
+    padding: 5px 8px 15px 0;
+  }
+
+  .artist-about-content {
+    padding: 10px 0;
+  }
+
+  .artist-about-text::before {
+    margin-bottom: 15px;
+    padding: 7px 12px;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .artist-about-text h1 {
+    margin-bottom: 18px;
+    padding-bottom: 17px;
+    font-size: 28px;
+    line-height: 1.4;
+    letter-spacing: -0.8px;
+  }
+
+  .artist-about-text h1::after {
+    width: 40px;
+  }
+
+  .artist-about-description {
+    gap: 12px;
+  }
+
+  .artist-about-description p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .artist-about-description p:first-child {
+    font-size: 14px;
+  }
+
+  .artist-about-text::after {
+    margin-top: 22px;
+    padding-top: 18px;
+    font-size: 39px;
+  }
+
+  .artist-about-image {
+    aspect-ratio: 1 / 1;
+  }
+
+  .artist-about-image::before {
+    top: -12px;
+    right: -12px;
+    bottom: 12px;
+    left: 12px;
+  }
+
+  .artist-about-image::after {
+    top: 8px;
+    right: -8px;
+    bottom: -8px;
+    left: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .artist-about-image img {
+    transition: none;
+  }
+
+  .artist-about-image:hover img {
+    transform: none;
+  }
+}

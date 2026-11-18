@@ -1,0 +1,549 @@
+.artist-registration-page {
+  min-height: 80vh;
+  padding: 42px 0 105px;
+  background: #f7faf9;
+  color: #173b42;
+}
+
+.artist-registration-container {
+  width: min(100% - 64px, 1250px);
+  margin-inline: auto;
+}
+
+.artist-registration-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #678187;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.artist-registration-back:hover {
+  color: #c77758;
+}
+
+.artist-registration-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(45px, 7vw, 110px);
+  margin-top: 65px;
+}
+
+.artist-registration-side {
+  padding-top: 35px;
+}
+
+.artist-registration-eyebrow {
+  color: #c77758;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.artist-registration-side h1 {
+  margin: 20px 0 25px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(46px, 4.8vw, 72px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 1.12;
+}
+
+.artist-registration-side h1 em {
+  display: block;
+  color: #c77758;
+  font-weight: 400;
+}
+
+.artist-registration-side > p {
+  max-width: 470px;
+  margin: 0;
+  color: #657f84;
+  font-size: 14px;
+  line-height: 1.95;
+}
+
+.artist-registration-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 65px;
+}
+
+.artist-registration-steps > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 19px;
+  padding-bottom: 32px;
+  opacity: 0.5;
+}
+
+.artist-registration-steps > div.active,
+.artist-registration-steps > div.completed {
+  opacity: 1;
+}
+
+.artist-registration-steps > div > span {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border: 1px solid #d4e2e3;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #173b42;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.artist-registration-steps > div.active > span {
+  border-color: #c77758;
+  background: #c77758;
+  color: #ffffff;
+}
+
+.artist-registration-steps > div.completed > span {
+  border-color: #173b42;
+  background: #173b42;
+  color: #ffffff;
+}
+
+.artist-registration-steps strong {
+  display: block;
+  margin: 3px 0 7px;
+  color: #173b42;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.artist-registration-steps small {
+  display: block;
+  color: #71888c;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.artist-registration-card {
+  padding: clamp(26px, 4vw, 48px);
+  border: 1px solid #e3ebeb;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 20px 55px rgba(23, 59, 66, 0.055);
+}
+
+.artist-registration-card-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 31px;
+}
+
+.artist-registration-icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 26px;
+  border-radius: 16px;
+  background: #ddeff3;
+  color: #173b42;
+}
+
+.artist-registration-card-heading h2 {
+  margin: 12px 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(30px, 3vw, 41px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.artist-registration-card-heading p {
+  margin: 0;
+  color: #6c8083;
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.artist-registration-card-heading p strong {
+  color: #173b42;
+}
+
+.artist-registration-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 17px;
+}
+
+.artist-registration-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  color: #173b42;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.artist-registration-fields label > span {
+  color: #c77758;
+}
+
+.artist-registration-fields .artist-registration-full {
+  grid-column: 1 / -1;
+}
+
+.artist-registration-fields input {
+  width: 100%;
+  min-width: 0;
+  height: 49px;
+  padding: 0 15px;
+  border: 1px solid #dbe6e7;
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff;
+  color: #173b42;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.artist-registration-fields input::placeholder {
+  color: #9aabad;
+}
+
+.artist-registration-fields input:focus {
+  border-color: #c77758;
+  box-shadow: 0 0 0 3px rgba(199, 119, 88, 0.1);
+}
+
+.artist-registration-date {
+  position: relative;
+}
+
+.artist-registration-date > svg {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  color: #8aa0a3;
+  pointer-events: none;
+}
+
+.artist-registration-date input {
+  padding-left: 45px;
+}
+
+.artist-registration-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 52px;
+  margin-top: 27px;
+  padding: 0 22px;
+  border: 1px solid #c77758;
+  border-radius: 999px;
+  background: #c77758;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.artist-registration-submit:hover:not(:disabled) {
+  background: #ad6248;
+  transform: translateY(-2px);
+}
+
+.artist-registration-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.artist-registration-footnote {
+  margin: 24px 0 0;
+  color: #84999d;
+  font-size: 11px;
+  line-height: 1.85;
+}
+
+.artist-registration-error,
+.artist-registration-success {
+  margin-top: 18px;
+  padding: 14px 17px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.artist-registration-error {
+  border: 1px solid #ebc8c3;
+  background: #fff3f1;
+  color: #aa4a3c;
+}
+
+.artist-registration-success {
+  border: 1px solid #c9e5d6;
+  background: #f0f9f3;
+  color: #28744d;
+}
+
+.artist-registration-code-label {
+  display: block;
+  margin: 0 0 13px;
+  color: #173b42;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.artist-registration-code {
+  display: block;
+  width: 100%;
+  height: 78px;
+  padding: 0 20px;
+  border: 1px solid #d5e4e6;
+  border-radius: 13px;
+  outline: none;
+  background: #f4f9fa;
+  color: #173b42;
+  font-family: inherit;
+  font-size: clamp(28px, 3vw, 37px);
+  font-weight: 700;
+  letter-spacing: 0.35em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.artist-registration-code:focus {
+  border-color: #c77758;
+  box-shadow: 0 0 0 3px rgba(199, 119, 88, 0.1);
+}
+
+.artist-registration-code::placeholder {
+  color: #b9ced1;
+}
+
+.artist-registration-code-hint {
+  margin: 13px 0 0;
+  color: #81969a;
+  font-size: 12px;
+}
+
+.artist-registration-resend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 26px;
+  font-size: 12px;
+}
+
+.artist-registration-resend > span {
+  color: #72888c;
+}
+
+.artist-registration-resend button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px;
+  border: none;
+  background: transparent;
+  color: #c77758;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.artist-registration-resend button:disabled {
+  color: #99a9ab;
+  cursor: not-allowed;
+}
+
+.artist-registration-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(13, 40, 47, 0.66);
+  backdrop-filter: blur(5px);
+}
+
+.artist-registration-modal {
+  width: min(100%, 510px);
+  padding: 48px 40px;
+  border: 1px solid #e1ecec;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 30px 85px rgba(0, 0, 0, 0.16);
+  text-align: center;
+}
+
+.artist-registration-modal-icon {
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: #eaf6ee;
+  color: #2d8055;
+}
+
+.artist-registration-modal h2 {
+  margin: 14px 0 18px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(29px, 3vw, 39px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.artist-registration-modal p {
+  margin: 0;
+  color: #698085;
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.artist-registration-pending-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 27px;
+  padding: 11px 18px;
+  border: 1px solid #eadfd3;
+  border-radius: 999px;
+  background: #fdf6ee;
+  color: #a76e4f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.artist-registration-pending-status span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c77758;
+}
+
+.artist-registration-modal .artist-registration-submit {
+  margin-top: 33px;
+}
+
+@media (max-width: 950px) {
+  .artist-registration-container {
+    width: min(100% - 36px, 1250px);
+  }
+
+  .artist-registration-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 35px;
+  }
+
+  .artist-registration-side {
+    padding-top: 0;
+  }
+
+  .artist-registration-side h1 {
+    max-width: 750px;
+    font-size: clamp(42px, 6vw, 60px);
+  }
+
+  .artist-registration-steps {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 35px;
+  }
+
+  .artist-registration-steps > div {
+    flex: 1;
+    min-width: 190px;
+    padding-bottom: 0;
+  }
+
+  .artist-registration-card {
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 600px) {
+  .artist-registration-page {
+    padding: 27px 0 60px;
+  }
+
+  .artist-registration-container {
+    width: min(100% - 28px, 1250px);
+  }
+
+  .artist-registration-side h1 {
+    font-size: 42px;
+  }
+
+  .artist-registration-side > p {
+    font-size: 13px;
+  }
+
+  .artist-registration-steps {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .artist-registration-steps > div {
+    flex: none;
+    min-width: 0;
+    padding-bottom: 0;
+  }
+
+  .artist-registration-card {
+    padding: 27px 20px;
+    border-radius: 15px;
+  }
+
+  .artist-registration-fields {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .artist-registration-fields .artist-registration-full {
+    grid-column: auto;
+  }
+
+  .artist-registration-card-heading h2 {
+    font-size: 32px;
+  }
+
+  .artist-registration-modal {
+    padding: 38px 23px;
+  }
+
+  .artist-registration-code {
+    height: 68px;
+    font-size: 29px;
+    letter-spacing: 0.25em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .artist-registration-page *,
+  .artist-registration-page *::before,
+  .artist-registration-page *::after {
+    transition: none !important;
+  }
+}

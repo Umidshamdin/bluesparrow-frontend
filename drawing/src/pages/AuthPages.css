@@ -1,0 +1,239 @@
+.minimal-auth {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 18px 100px;
+  background: #f7fafb;
+}
+
+.minimal-auth-card {
+  width: min(100%, 530px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 42px;
+  border: 1px solid #dce7e9;
+  border-radius: 19px;
+  background: #ffffff;
+  box-shadow: 0 22px 65px rgba(23, 59, 66, .06);
+}
+
+.minimal-auth-card h1 {
+  margin: 0 0 12px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 37px;
+  font-weight: 500;
+  color: #173b42;
+}
+
+.minimal-auth-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #173b42;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.minimal-auth-card input {
+  width: 100%;
+  min-width: 0;
+  height: 49px;
+  padding: 0 15px;
+  border: 1px solid #d6e2e5;
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff;
+  color: #173b42;
+  font-size: 14px;
+}
+
+.minimal-auth-card input:focus {
+  border-color: #c77758;
+  box-shadow: 0 0 0 3px rgba(199, 119, 88, .1);
+}
+
+.auth-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.auth-password-field {
+  position: relative;
+}
+
+.auth-password-field input {
+  padding-right: 50px;
+}
+
+.auth-password-field button {
+  position: absolute;
+  top: 0;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 49px;
+  border: 0;
+  background: transparent;
+  color: #789096;
+}
+
+.auth-hint {
+  color: #758b91;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.auth-form-link,
+.auth-link-button {
+  align-self: center;
+  border: 0;
+  background: transparent;
+  color: #c77758;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.auth-link-button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.minimal-auth-card .btn-wide {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.auth-form-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 15px;
+  background: #ddeff3;
+  color: #173b42;
+}
+
+.minimal-auth-card .auth-otp {
+  height: 70px;
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: .3em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* =======================================
+   REGISTER FORM — GENİŞ GÖRÜNÜŞ
+   Yalnız qeydiyyat formasına tətbiq edilir
+   ======================================= */
+
+.minimal-auth-register {
+  width: min(100%, 860px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  column-gap: 24px;
+  row-gap: 20px;
+  padding: 46px 52px;
+}
+
+.minimal-auth-register > h1 {
+  grid-column: 1 / -1;
+  margin-bottom: 8px;
+}
+
+.minimal-auth-register > .auth-field-grid {
+  grid-column: 1 / -1;
+  gap: 24px;
+}
+
+.minimal-auth-register > label:nth-of-type(3) {
+  grid-column: 1 / -1;
+}
+
+.minimal-auth-register > .auth-hint,
+.minimal-auth-register > .error-box,
+.minimal-auth-register > .btn-wide,
+.minimal-auth-register > .auth-form-link {
+  grid-column: 1 / -1;
+}
+
+.minimal-auth-register > .btn-wide {
+  min-height: 52px;
+  margin-top: 4px;
+}
+
+.minimal-auth-register > .auth-form-link {
+  justify-self: center;
+}
+
+.minimal-auth-register input {
+  height: 52px;
+}
+
+/* =======================================
+   RESPONSIVE
+   ======================================= */
+
+@media (max-width: 900px) {
+  .minimal-auth-register {
+    width: min(100%, 760px);
+    padding: 38px 36px;
+    column-gap: 18px;
+  }
+
+  .minimal-auth-register > .auth-field-grid {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 650px) {
+  .minimal-auth-register {
+    grid-template-columns: 1fr;
+    padding: 30px 22px;
+    gap: 18px;
+  }
+
+  .minimal-auth-register > .auth-field-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .minimal-auth-register > h1,
+  .minimal-auth-register > .auth-field-grid,
+  .minimal-auth-register > label:nth-of-type(3),
+  .minimal-auth-register > .auth-hint,
+  .minimal-auth-register > .error-box,
+  .minimal-auth-register > .btn-wide,
+  .minimal-auth-register > .auth-form-link {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .minimal-auth {
+    padding: 35px 14px 65px;
+  }
+
+  .minimal-auth-card {
+    padding: 26px 20px;
+  }
+
+  .minimal-auth-card h1 {
+    font-size: 32px;
+  }
+
+  .auth-field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .minimal-auth-register {
+    padding: 30px 22px;
+  }
+}
