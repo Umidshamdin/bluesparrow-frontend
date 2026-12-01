@@ -1,0 +1,263 @@
+.cart-summary .btn-wide {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.cart-sold {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fee8e7;
+  color: #b54339;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+/* MODAL BACKDROP */
+
+.checkout-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 24px;
+  background: rgba(12, 35, 42, 0.72);
+  backdrop-filter: blur(5px);
+}
+
+/* GENİŞ SİFARİŞ MODALI */
+
+.checkout-modal {
+  width: min(100%, 1050px);
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 44px 52px;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 25px 90px rgba(0, 0, 0, 0.2);
+}
+
+/* MODAL HEADER */
+
+.checkout-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.checkout-modal-header h2 {
+  margin: 0;
+  font: 500 38px Georgia, "Times New Roman", serif;
+  color: #173b42;
+}
+
+.checkout-modal-header button {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #dce7e9;
+  border-radius: 50%;
+  background: #fff;
+  color: #173b42;
+  transition: background 0.2s;
+}
+
+.checkout-modal-header button:hover {
+  background: #f2f8f8;
+}
+
+/* FORM XANALARI */
+
+.checkout-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 28px;
+  row-gap: 24px;
+}
+
+/*
+  DÜZƏLİŞ:
+  Label flex-column deyil, block oldu.
+  Beləliklə ulduz xananın adının yanında görünür.
+*/
+
+.checkout-fields label {
+  display: block;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #173b42;
+}
+
+/* MƏCBURİ XANA ULDUZU */
+
+.checkout-fields label > span {
+  display: inline;
+  margin-left: 3px;
+  color: #c77758;
+  font-size: 14px;
+  font-weight: 800;
+  vertical-align: baseline;
+}
+
+/* INPUT XANALARI */
+
+.checkout-fields input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 54px;
+  margin-top: 10px;
+  padding: 0 17px;
+  border: 1px solid #d5e3e5;
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff;
+  color: #173b42;
+  font-size: 14px;
+  font-weight: 400;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.checkout-fields input:focus {
+  border-color: #c77758;
+  box-shadow: 0 0 0 3px rgba(199, 119, 88, 0.1);
+}
+
+/* MƏLUMATLANDIRMA */
+
+.checkout-privacy-note {
+  margin: 30px 0;
+  padding: 18px 22px;
+  border-radius: 11px;
+  background: #f2f8f8;
+  color: #627d83;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* SİFARİŞİ GÖNDƏR DÜYMƏSİ */
+
+.checkout-modal form > .btn-wide {
+  width: 100%;
+  min-height: 54px;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+/* SİFARİŞ UĞURLUDUR MODALI */
+
+.checkout-success {
+  width: min(100%, 490px);
+  padding: 47px 36px;
+  border-radius: 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.checkout-success > svg {
+  color: #278654;
+}
+
+.checkout-success h2 {
+  margin: 24px 0 17px;
+  font: 500 33px Georgia, "Times New Roman", serif;
+}
+
+.checkout-success p {
+  color: #6c8588;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.checkout-success .btn {
+  margin-top: 26px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .checkout-modal {
+    width: min(100%, 800px);
+    padding: 36px 30px;
+  }
+
+  .checkout-fields {
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+
+  .checkout-modal-header h2 {
+    font-size: 33px;
+  }
+}
+
+/* MOBİL */
+
+@media (max-width: 650px) {
+  .checkout-modal-backdrop {
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .checkout-modal {
+    width: 100%;
+    max-height: calc(100dvh - 24px);
+    padding: 25px 20px;
+    border-radius: 16px;
+  }
+
+  .checkout-modal-header {
+    margin-bottom: 25px;
+  }
+
+  .checkout-modal-header h2 {
+    font-size: 27px;
+  }
+
+  .checkout-fields {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .checkout-fields label {
+    display: block;
+    font-size: 13px;
+  }
+
+  .checkout-fields label > span {
+    display: inline;
+    margin-left: 3px;
+  }
+
+  .checkout-fields input {
+    height: 51px;
+    margin-top: 9px;
+    font-size: 14px;
+  }
+
+  .checkout-privacy-note {
+    margin: 24px 0;
+    padding: 15px;
+    font-size: 12px;
+  }
+
+  .checkout-modal form > .btn-wide {
+    min-height: 50px;
+  }
+
+  .checkout-success {
+    padding: 35px 22px;
+    margin: auto;
+  }
+}
